@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <link rel="manifest" href="manifest.json">
+    <title>Google Extension</title>
+</head>
+<body>
+    <main class="container">
+        <header class="header">
+            <h1 class="title">Saved Links &amp; Notes</h1>
+        </header>
+
+        <div class="input-wrapper">
+            <input type="text" id="input-el" placeholder="Paste a URL or type a note..." autocomplete="off">
+        </div>
+
+        <div class="btn-group">
+            <button id="input-btn" class="btn btn-primary">Save Input</button>
+            <button id="save-btn" class="btn btn-secondary">Save Tab</button>
+            <button id="delete-btn" class="btn btn-danger" title="Double-click to delete all">Delete All</button>
+        </div>
+
+        <ul id="ul-el" class="item-list"></ul>
+    </main>
+
+    <script src="index.js"></script>
+</body>
+</html>
